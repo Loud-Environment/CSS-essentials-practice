@@ -96,7 +96,8 @@ section button {
   background-color: var(--accent-background--);
   color: var(--background--);
   padding: 10px 20px;
-  font-size: 20px;
+  font-size: 25px;
+  font-weight: bold;
 }
 
 /* Styling the widget */
